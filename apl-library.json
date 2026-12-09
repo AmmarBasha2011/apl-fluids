@@ -1,20 +1,20 @@
 {
-  "name": "fluids",
-  "package": "fluids",
-  "version": "1.0.0",
-  "title": "مكتبة fluids — مكتبة fluids للغة APL للغة APL",
-  "description": "مكتبة fluids للغة APL. كلمات عربية للغة APL تلف حزمة fluids.",
-  "entry": "fluids_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fluids"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fluids"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fluids"
+ "name": "fluids",
+ "package": "fluids",
+ "version": "1.0.0",
+ "title": "مكتبة fluids للغة APL",
+ "description": "مكتبة fluids للغة APL. كلمات عربية للغة APL تلف حزمة fluids.",
+ "entry": "fluids_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fluids"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fluids"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fluids"
 }
