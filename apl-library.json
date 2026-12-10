@@ -3,7 +3,7 @@
  "package": "fluids",
  "version": "1.0.0",
  "title": "مكتبة fluids للغة APL",
- "description": "مكتبة fluids للغة APL. كلمات عربية للغة APL تلف حزمة fluids.",
+ "description": "حسابات ديناميكا الموائع الهندسية بأسماء عربية: الغلاف الجوي القياسي وكتلته.",
  "entry": "fluids_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
